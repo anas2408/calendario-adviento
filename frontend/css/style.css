@@ -1,0 +1,249 @@
+
+/* ===== CONFIGURACIÓN GENERAL ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #fff0f3, #ffe4ec, #fff7f0);
+    color: #704653;
+    min-height: 100vh;
+}
+
+/* ===== CABECERA ===== */
+
+header {
+    text-align: center;
+    padding: 65px 20px 45px;
+}
+
+header h1 {
+    font-size: 42px;
+    color: #c45c7a;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 17px;
+    color: #986a78;
+    line-height: 1.6;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+
+.calendar-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.calendar-section h2 {
+    color: #b65b78;
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #a77a86;
+    margin-bottom: 35px;
+    font-style: italic;
+}
+
+/* ===== CUADRÍCULA DEL CALENDARIO ===== */
+
+.calendar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+/* ===== CASILLAS ===== */
+
+.door {
+    min-height: 155px;
+    background: rgba(255, 255, 255, 0.85);
+    border: 2px solid #f1c6d1;
+    border-radius: 18px;
+    padding: 20px 12px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    box-shadow: 0 5px 15px rgba(190, 105, 130, 0.12);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                background 0.3s ease;
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* Número del día */
+
+.door-number {
+    font-size: 30px;
+    font-weight: bold;
+    color: #c47b91;
+}
+
+/* Candado o corazón */
+
+.door-icon {
+    font-size: 25px;
+}
+
+/* Texto del plan */
+
+.door-content {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #805361;
+}
+
+/* ===== DÍAS BLOQUEADOS ===== */
+
+.door:not(.unlocked) {
+    background: rgba(255, 255, 255, 0.55);
+    opacity: 0.7;
+}
+
+/* ===== DÍAS DESBLOQUEADOS ===== */
+
+.door.unlocked {
+    background: linear-gradient(145deg, #fff, #fff0f5);
+    border-color: #dba3b4;
+    box-shadow: 0 5px 20px rgba(196, 92, 122, 0.2);
+}
+
+.door.unlocked .door-number {
+    color: #bd5575;
+}
+
+.door.unlocked:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(196, 92, 122, 0.25);
+}
+
+/* ===== PIE DE PÁGINA ===== */
+
+footer {
+    text-align: center;
+    padding: 50px 20px 30px;
+    color: #bd7d91;
+    font-size: 15px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 700px) {
+
+    header {
+        padding: 45px 15px 30px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    .calendar-section h2 {
+        font-size: 23px;
+    }
+
+    .calendar {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+    .door {
+        min-height: 130px;
+        padding: 12px 6px;
+    }
+
+    .door-number {
+        font-size: 25px;
+    }
+
+    .door-content {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .calendar {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ===== CASILLAS BLOQUEADAS ===== */
+
+.door.locked {
+    cursor: not-allowed;
+}
+
+/* ===== CASILLAS DESBLOQUEADAS ===== */
+
+.door.unlocked {
+    cursor: pointer;
+}
+
+/* ===== ANIMACIÓN DE APERTURA ===== */
+
+.door.unlocked.open {
+    background: linear-gradient(145deg, #fff0f5, #ffe0e9);
+    border-color: #c47b91;
+    transform: scale(1.04);
+    box-shadow: 0 10px 30px rgba(196, 92, 122, 0.3);
+}
+
+.door.open .door-icon {
+    animation: heartBeat 0.7s ease;
+}
+
+.door.open .door-content {
+    color: #a94768;
+    font-weight: bold;
+    font-size: 14px;
+    animation: reveal 0.5s ease;
+}
+
+@keyframes heartBeat {
+    0% {
+        transform: scale(1);
+    }
+
+    30% {
+        transform: scale(1.4);
+    }
+
+    60% {
+        transform: scale(0.9);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

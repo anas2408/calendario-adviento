@@ -1,0 +1,158 @@
+
+[
+  {
+    "day": 1,
+    "title": "Noche de cine",
+    "description": "Vemos el Grinch."
+  },
+  {
+    "day": 2,
+    "title": "Torneo de videojuegos",
+    "description": "Jugad a vuestro videojuego favorito. El perdedor tendrá que cumplir un pequeño reto elegido por el ganador."
+  },
+  {
+    "day": 3,
+    "title": "Cartas de amor",
+    "description": "Escribid una carta sincera contando cinco cosas que os encantan del otro. Leedlas juntos por videollamada."
+  },
+  {
+    "day": 4,
+    "title": "¿Cuánto nos conocemos?",
+    "description": "Preparad diez preguntas sobre vuestra relación. Por cada respuesta incorrecta habrá un castigo divertido."
+  },
+  {
+    "day": 5,
+    "title": "Verdad o reto",
+    "description": "Jugad a verdad o reto con preguntas románticas, vergonzosas y divertidas."
+  },
+  {
+    "day": 6,
+    "title": "Directo de Dess",
+    "description": "Vemos un directo a elección de Alma."
+  },
+  {
+    "day": 7,
+    "title": "Noche de trivial",
+    "description": "Haced un concurso de cultura general, películas, música y preguntas sobre vosotros."
+  },
+  {
+    "day": 8,
+    "title": "Manualidades navideñas",
+    "description": "Haced una decoración navideña cada uno y enseñad el resultado. Podéis enviárosla posteriormente."
+  },
+  {
+    "day": 9,
+    "title": "Nuestra historia",
+    "description": "Recordad cómo os conocisteis, vuestro primer mensaje, vuestra primera cita y vuestro momento favorito."
+  },
+  {
+    "day": 10,
+    "title": "Juegos de mesa online",
+    "description": "Jugad al ajedrez, UNO, damas o cualquier juego online para dos. ¡Que gane el mejor!"
+  },
+  {
+    "day": 11,
+    "title": "Reto de dibujo",
+    "description": "Dibujad algo en 2 minutos y comparad resultados."
+  },
+  {
+    "day": 12,
+    "title": "Quiz de cultura general",
+    "description": "¿Quién sabe más?"
+  },
+  {
+    "day": 13,
+    "title": "Noche de terror",
+    "description": "Jugad a un juego de miedo juntos."
+  },
+  {
+    "day": 14,
+    "title": "Directo de Illojuan",
+    "description": "Vemos un directo de Illojuan a elección de los dos."
+  },
+  {
+    "day": 15,
+    "title": "Reto de memes",
+    "description": "Enviad memes hasta que uno no pueda parar de reír."
+  },
+  {
+    "day": 16,
+    "title": "Noche de Minecraft",
+    "description": "Cread un mundo y construid algo juntos."
+  },
+  {
+    "day": 17,
+    "title": "¿Quién me conoce mejor?",
+    "description": "Preparaos preguntas sobre vuestra amistad."
+  },
+  {
+    "day": 18,
+    "title": "Reaccionar a vídeos antiguos",
+    "description": "Buscad vídeos absurdos de YouTube."
+  },
+  {
+    "day": 19,
+    "title": "Noche de Gartic Phone",
+    "description": "Dibujad y adivinad frases."
+  },
+  {
+    "day": 20,
+    "title": "Nuestra banda sonora",
+    "description": "Cread una playlist de diez canciones que os recuerden a vuestra relación. Explicad por qué habéis elegido cada una."
+  },
+  {
+    "day": 21,
+    "title": "Noche de Roblox",
+    "description": "Probad juegos aleatorios y puntuadlos."
+  },
+  {
+    "day": 22,
+    "title": "PowerPoint absurdo",
+    "description": "Preparad una presentación de un tema ridículo y exponedla."
+  },
+  {
+    "day": 23,
+    "title": "Directo de Agustabel",
+    "description": ""
+  },
+  {
+    "day": 24,
+    "title": "Adivina la canción",
+    "description": "Uno pone unos segundos y el otro tiene que adivinarla."
+  },
+  {
+    "day": 25,
+    "title": "Noche de juegos gratuitos",
+    "description": "Probad juegos online para dos."
+  },
+  {
+    "day": 26,
+    "title": "Noche de música",
+    "description": "Descubrid canciones nuevas y puntuadlas."
+  },
+  {
+    "day": 27,
+    "title": "Especial Navidad",
+    "description": "Jugad a juegos navideños online y compartid vuestras tradiciones."
+  },
+  {
+    "day": 28,
+    "title": "Torneo de minijuegos",
+    "description": "Organizad varias pruebas y nombrad un campeón."
+  },
+  {
+    "day": 29,
+    "title": "Historias improvisadas",
+    "description": "Cread una historia absurda diciendo una frase cada uno."
+  },
+  {
+    "day": 30,
+    "title": "Noche de juegos de preguntas",
+    "description": "Probad preguntas difíciles, absurdas y comprometedoras."
+  },
+  {
+    "day": 31,
+    "title": "Especial fin de año",
+    "description": "Repasad los mejores momentos, fails y anécdotas del año."
+  }
+]
